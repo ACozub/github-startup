@@ -119,3 +119,23 @@
 **Link:** https://framesail.com/blog/ai-paper-cutout-animation
 
 **Why It Matters:** This article explores how AI can create paper cutout animation while maintaining consistent textures, layered materials, and character designs across multiple shots. It is relevant to my project because it introduces an alternative to clay and LEGO animation that might be easier for AI to replicate convincingly, while offering techniques for preserving a handmade appearance in AI-generated videos.
+
+### Source 13 — Stop-motion imperfection: why animation needs the human touch
+
+**Creator:** Queline Meadows / British Film Institute (BFI)
+
+**Type:** Film analysis / Critical article
+
+**Link:** <https://www.bfi.org.uk/features/stop-motion-imperfection-why-animation-needs-human-touch>
+
+**Why It Matters:** This article explores how imperfections like uneven movement, visible textures, and frame-by-frame inconsistencies give stop-motion its handmade quality. It helps me understand the difference between intentional imperfections and AI-generated mistakes, which could guide how I approach my next animation experiments.
+
+### Source 14 — Inspired 3D Short Film Production: Story — Part 2
+
+**Creator:** Jeremy Cantor and Pepe Valencia
+
+**Type:** Educational book excerpt / animation production article (2004)
+
+**Link:** <https://www.awn.com/vfxworld/inspired-3d-short-film-production-story-part-2>
+
+**Why It Matters:** The article discusses storytelling structures specifically for short animations, including visual gags, surprise reveals, and pacing. It helps me figure out how to make the sandwich coming to life feel like a proper horror-comedy payoff rather than a random event.

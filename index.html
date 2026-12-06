@@ -5,11 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Artificial Motion | Andy’s stop-motion research</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&amp;display=swap">
-  <link rel="stylesheet" href="style.css?v=rounded-cover">
-  <link rel="stylesheet" href="https://dashersw.github.io/liquid-glass-js/glass.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
-  <script defer src="https://dashersw.github.io/liquid-glass-js/container.js"></script>
-  <script defer src="notebook-glass.js"></script>
+  <link rel="stylesheet" href="style.css?v=film-hero">
   <script type="importmap">
     {
       "imports": {
@@ -24,27 +20,27 @@
   <script type="module" src="cover-gradient.js?v=neon-1"></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to research</a>
-<header><div class="bar"><strong>Andy’s studio notebook</strong><nav aria-label="Sections"><a href="#log">Experiments</a><a href="#sources">Sources</a><a href="#gallery">Visual notes</a><a href="#workspace">Workspace</a></nav></div></header>
+<a class="skip" href="#main">Skip to film</a>
+<header><div class="bar"><strong>Andy’s studio notebook</strong><nav aria-label="Sections"><a href="#film">Film</a><a href="#log">Findings</a><a href="#sources">Sources</a><a href="#gallery">Visual notes</a><a href="#workspace">Workspace</a></nav></div></header>
 <main id="main">
-  <section class="cover" aria-labelledby="title">
+  <section id="film" class="cover" aria-labelledby="title">
     <div class="cover-gradient" aria-hidden="true" inert></div>
-    <div class="cover-content">
-      <div><p class="label">AI + Design Studio / Stop-motion research</p>
-        <h1 id="title">Artificial<br><i>Motion</i></h1>
-        <p class="question">How far can generative AI be pushed to create convincing stop-motion animation, and what can its successes and failures reveal about the technology's creative potential and limitations?</p>
-        <p>I’m working toward a 30–60 second short. I judge each shot by its movement and timing, the consistency of its materials, and how much control I have over the next pose.</p>
-      </div>
-      <figure class="cover-art"><a href="images/visual-notes-ii4.jpg"><img src="images/visual-notes-ii4.jpg" alt="Notebook spread with a layered paper landscape, a bird sketch and a comparison of cutout movement and stepped animation."></a><figcaption><span>From my notebook · Paper cutout motion study</span></figcaption></figure>
+    <div class="film-content">
+      <p class="label">Artificial Motion / AI + Design Studio / Project 2</p>
+      <h1 id="title">The Midnight <i>Snack</i></h1>
+      <p>A late-night trip to the fridge takes a strange turn. An AI-generated stop-motion-style short by Andy Cozub.</p>
+      <video controls playsinline preload="metadata" width="1280" height="720" aria-label="The Midnight Snack, final animation">
+        <source src="videos/the-midnight-snack.mp4" type="video/mp4">
+        <a href="videos/the-midnight-snack.mp4">Open The Midnight Snack as an MP4</a>
+      </video>
     </div>
   </section>
-  <section id="log"><h2>Experiment log</h2>
+  <section id="log"><h2>What I learned from the motion tests</h2>
     <ol class="log">
-      <li><span class="label">Day 5 · Flow</span><div><h3>Walk, then wave</h3><p>The LEGO figure kept its rigid shape, but its legs bent incorrectly and its head twisted during the wave. On the next pass I specified which joints could move.</p></div></li>
-      <li><span class="label">Day 6 · Flow</span><div><h3>Clay in motion</h3><p>The blob changed shape, but the movement felt computer-generated. I want to try fewer poses and give each change in silhouette a purpose.</p></div></li>
-      <li><time class="label" datetime="2026-11-17">17 Nov 2026 · Review</time><div><h3>What the Flow tests taught me</h3><p>A convincing still can fall apart in motion. The bird barely lifted off the ground, and the run cycle missed the obstacle jump even after prompt revisions. I’m keeping these clips for comparison.</p></div></li>
+      <li><span class="label">LEGO / articulation</span><div><h3>The wave gave it away</h3><p>Flow kept the minifigure rigid, but its legs bent in the wrong places and its head twisted when it waved. Watching one joint at a time helped me see exactly where the motion broke down.</p></div></li>
+      <li><span class="label">Clay / timing</span><div><h3>Clay texture only got me halfway</h3><p>The blob looked like clay. Once it started changing shape, the movement felt computer-generated. That made the spacing between poses worth a closer look.</p><a href="research/interaction-3.html">Research on building a shot one pose at a time</a></div></li>
+      <li><span class="label">Paper bird / takeoff</span><div><h3>Flapping wings didn&rsquo;t sell the flight</h3><p>The bird barely lifted off the ground. The moment I kept watching was when its feet should have left the surface.</p><a href="research/interaction-4.html">Research on paper-cutout movement</a></div></li>
     </ol>
-    <aside><strong>Next experiment</strong><p>Animate the same paper cutout taking off in two ways: generate a clip, then build the action one pose at a time. Compare when its feet leave the ground and whether the paper edges hold their shape.</p></aside>
   </section>
   <section id="sources"><h2>Sources &amp; notes</h2><div class="pairs">
     <article><p class="label">Interaction 3 · PixCirce</p><h3><a href="https://pixcirce.com/blog/how-to-make-stop-motion-animation-with-ai" target="_blank" rel="noopener noreferrer">Building a shot one pose at a time</a></h3><p>Changing one pose per frame gives me a way to test whether the character, set and lighting hold steady. PixCirce’s consistency claims still need an independent trial.</p><a class="note-link" href="research/interaction-3.html">Read interaction 3 notes</a></article>

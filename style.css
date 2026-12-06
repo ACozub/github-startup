@@ -161,3 +161,15 @@ header { border-bottom: 0; }
     background: linear-gradient(165deg, #0d0d0ded, #0d0d0dce 58%, #0d0d0d66);
   }
 }
+
+.film-content { position: relative; z-index: 1; max-width: 60rem; margin-inline: auto; }
+.film-content h1 { font-size: clamp(2.5rem, 6vw, 5rem); }
+.film-content video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 1.25rem;
+  border: 1px solid var(--rule);
+  border-radius: 1rem;
+  background: #000;
+}

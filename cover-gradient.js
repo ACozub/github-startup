@@ -24,10 +24,10 @@ async function updateGradient() {
       pixelDensity: 1, style: { position: 'absolute', inset: 0, width: '100%', height: '100%' }
     }, createElement(ShaderGradient, {
       type: 'plane', animate: 'on', lightType: '3d', grain: 'off',
-      color1: palette.getPropertyValue('--neon-green').trim(),
-      color2: palette.getPropertyValue('--electric-blue').trim(),
-      color3: palette.getPropertyValue('--hot-pink').trim(),
-      brightness: 1,
+      color1: palette.getPropertyValue('--shadow-blue').trim(),
+      color2: palette.getPropertyValue('--fridge-light').trim(),
+      color3: palette.getPropertyValue('--lamplight').trim(),
+      brightness: 0.78,
       cDistance: 3.6, cPolarAngle: 90, uFrequency: 5.5, uStrength: 4, uSpeed: 0.12
     })));
   } catch (error) {

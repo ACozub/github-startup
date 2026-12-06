@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Artificial Motion | Andy’s stop-motion research</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&amp;display=swap">
-  <link rel="stylesheet" href="style.css?v=centered-play">
+  <link rel="stylesheet" href="style.css?v=film-findings">
   <script defer src="film-player.js"></script>
   <script type="importmap">
     {
@@ -37,14 +37,54 @@
         </video>
         <button class="film-play" type="button" hidden aria-label="Play The Midnight Snack"><span aria-hidden="true"></span></button>
       </div>
+      <aside class="film-credit"><strong>My role</strong><p>Google Flow generated the footage clips. I developed the concept, chose the references, and wrote and revised the prompts. For the sandwich reveal and a few other shots, I cut pieces from multiple generations together to get the action I had in mind. I edited the finished film, put together all of the sound design, and created the titles.</p></aside>
     </div>
   </section>
-  <section id="log"><h2>What I learned from the motion tests</h2>
-    <ol class="log">
-      <li><span class="label">LEGO / articulation</span><div><h3>The wave gave it away</h3><p>Flow kept the minifigure rigid, but its legs bent in the wrong places and its head twisted when it waved. Watching one joint at a time helped me see exactly where the motion broke down.</p></div></li>
-      <li><span class="label">Clay / timing</span><div><h3>Clay texture only got me halfway</h3><p>The blob looked like clay. Once it started changing shape, the movement felt computer-generated. That made the spacing between poses worth a closer look.</p><a href="research/interaction-3.html">Research on building a shot one pose at a time</a></div></li>
-      <li><span class="label">Paper bird / takeoff</span><div><h3>Flapping wings didn&rsquo;t sell the flight</h3><p>The bird barely lifted off the ground. The moment I kept watching was when its feet should have left the surface.</p><a href="research/interaction-4.html">Research on paper-cutout movement</a></div></li>
-    </ol>
+  <section id="log">
+    <h2>What I learned making <i>The Midnight Snack</i></h2>
+    <p>I started Project 2 thinking I&rsquo;d build an app to help people prepare for a stop-motion shoot. The question I kept coming back to was whether AI could actually animate something I&rsquo;d believe was sitting on a set. Making a short gave me a way to test that. I wanted to finish the film even if some of the movement gave the AI away.</p>
+    <article>
+      <h3>The wave gave it away</h3>
+      <p>Google Flow got the LEGO minifigure close enough that I recognized it immediately. Then it waved. Its head twisted, and its legs bent in places where a real minifigure has no joint. I ran into a similar problem with the paper bird. The reference helped Flow get the folded-paper look, but its feet barely left the ground. Watching the feet told me more about whether the shot worked than looking at the wings.</p>
+      <div class="test-clips">
+        <figure>
+          <video controls playsinline preload="metadata" src="videos/lego-walk.mp4" aria-label="LEGO walk and wave"><a href="videos/lego-walk.mp4">Open clip</a></video>
+          <figcaption>LEGO walk and wave</figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="metadata" src="videos/paper-bird.mp4" aria-label="Paper bird takeoff"><a href="videos/paper-bird.mp4">Open clip</a></video>
+          <figcaption>Paper bird takeoff</figcaption>
+        </figure>
+      </div>
+      <a href="research/interaction-4.html">Research on paper-cutout movement</a>
+    </article>
+    <article>
+      <h3>I could only rewrite &ldquo;jump&rdquo; so many times</h3>
+      <p>I asked a character to run and jump over an obstacle. Even after several revisions, Flow kept missing the jump. That changed how I planned shots. If a prompt kept failing, I&rsquo;d ask which action the audience actually needed to see. For <i>The Midnight Snack</i>, I could break the setup into smaller beats: a hand reaches for the fridge, the door opens, the sandwich moves. Each clip gave me one thing to judge.</p>
+      <div class="test-clips">
+        <figure>
+          <video controls playsinline preload="metadata" src="videos/clay-jump.mp4" aria-label="Clay obstacle jump"><a href="videos/clay-jump.mp4">Open clip</a></video>
+          <figcaption>Clay obstacle jump</figcaption>
+        </figure>
+      </div>
+      <a href="research/interaction-3.html">Research on building a shot one pose at a time</a>
+    </article>
+    <article>
+      <h3>A little twitch can work</h3>
+      <p>The clay test helped me figure out what bothered me about some of the footage. I could recognize the material, but the way the blob changed shape still felt digital. Reading Queline Meadows on the shifting fur in <i>Fantastic Mr. Fox</i> gave me a better way to describe the difference. A little movement in the fur makes me picture someone handling the puppet between frames. A LEGO knee bending makes me question how the puppet could have moved at all.</p>
+      <div class="test-clips">
+        <figure>
+          <video controls playsinline preload="metadata" src="videos/clay-bounce.mp4" aria-label="Clay bounce"><a href="videos/clay-bounce.mp4">Open clip</a></video>
+          <figcaption>Clay bounce</figcaption>
+        </figure>
+      </div>
+      <a href="research/interaction-5.html">Research on handmade movement</a>
+    </article>
+    <article>
+      <h3>The reveal came together in the edit</h3>
+      <p>I had a rough idea of how I wanted the sandwich reveal to play out. It still had to look like something you&rsquo;d reach into the fridge for, right up until it moved. I ended up cutting together pieces from several Google Flow clips to get the shot I had in mind. I did that for a few other shots, too. One thing I learned was that a generation could miss the shot as a whole and still give me a few seconds worth keeping.</p>
+      <nav aria-label="Sandwich reveal references"><a href="https://media.milanote.com/p/files/1XyhmQ1qw7cC3V/mW4/Miniature_sandwich_comes_alive_874f6d8a.mp4" target="_blank" rel="noopener noreferrer">Watch the early sandwich clip</a><a href="research/interaction-6.html">Research on setting up the reveal</a></nav>
+    </article>
   </section>
   <section id="sources"><h2>Sources &amp; notes</h2><div class="pairs">
     <article><p class="label">Interaction 5 &middot; British Film Institute</p><h3><a href="https://www.bfi.org.uk/features/stop-motion-imperfection-why-animation-needs-human-touch" target="_blank" rel="noopener noreferrer">What makes movement feel handmade?</a></h3><p>A shift in the fur between frames can make a puppet feel tangible. My LEGO tests raised a different question: does the movement still make sense for that body?</p><a class="note-link" href="research/interaction-5.html">Read interaction 5 notes</a></article>

@@ -176,18 +176,20 @@ header { border-bottom: 0; }
 
 .film-play {
   position: absolute;
-  inset: auto 3% 5% auto;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   margin: 0;
   width: clamp(3.25rem, 8vw, 5rem);
   aspect-ratio: 1;
   padding: 0;
-  border: 2px solid var(--neon-green);
+  border: 1px solid rgb(255 255 255 / 35%);
   border-radius: 50%;
-  background: #0d0d0deb;
-  color: var(--neon-green);
+  background: rgb(45 45 45 / 45%);
+  color: rgb(255 255 255 / 85%);
   cursor: pointer;
 }
-.film-play:hover, .film-play:focus-visible { background: var(--neon-green); color: var(--paper); }
+.film-play:hover, .film-play:focus-visible { background: rgb(25 25 25 / 85%); color: white; }
 .film-play span {
   display: block;
   width: 0;

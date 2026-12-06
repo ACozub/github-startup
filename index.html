@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Artificial Motion | Andy’s stop-motion research</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&amp;display=swap">
-  <link rel="stylesheet" href="style.css?v=film-hero">
+  <link rel="stylesheet" href="style.css?v=film-poster">
+  <script defer src="film-player.js"></script>
   <script type="importmap">
     {
       "imports": {
@@ -29,10 +30,13 @@
       <p class="label">Artificial Motion / AI + Design Studio / Project 2</p>
       <h1 id="title">The Midnight <i>Snack</i></h1>
       <p>A late-night trip to the fridge takes a strange turn. An AI-generated stop-motion-style short by Andy Cozub.</p>
-      <video controls playsinline preload="metadata" width="1280" height="720" aria-label="The Midnight Snack, final animation">
-        <source src="videos/the-midnight-snack.mp4" type="video/mp4">
-        <a href="videos/the-midnight-snack.mp4">Open The Midnight Snack as an MP4</a>
-      </video>
+      <div class="film-player">
+        <video poster="images/midnight-snack-title.svg" controls playsinline preload="metadata" width="1280" height="720" aria-label="The Midnight Snack, final animation">
+          <source src="videos/the-midnight-snack.mp4" type="video/mp4">
+          <a href="videos/the-midnight-snack.mp4">Open The Midnight Snack as an MP4</a>
+        </video>
+        <button class="film-play" type="button" hidden aria-label="Play The Midnight Snack"><span aria-hidden="true"></span></button>
+      </div>
     </div>
   </section>
   <section id="log"><h2>What I learned from the motion tests</h2>

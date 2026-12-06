@@ -164,12 +164,35 @@ header { border-bottom: 0; }
 
 .film-content { position: relative; z-index: 1; max-width: 60rem; margin-inline: auto; }
 .film-content h1 { font-size: clamp(2.5rem, 6vw, 5rem); }
-.film-content video {
+.film-player { position: relative; margin-top: 1.25rem; }
+.film-player video {
   display: block;
   width: 100%;
   height: auto;
-  margin-top: 1.25rem;
   border: 1px solid var(--rule);
   border-radius: 1rem;
   background: #000;
+}
+
+.film-play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: clamp(3.25rem, 8vw, 5rem);
+  aspect-ratio: 1;
+  padding: 0;
+  border: 2px solid var(--neon-green);
+  border-radius: 50%;
+  background: #0d0d0deb;
+  color: var(--neon-green);
+  cursor: pointer;
+}
+.film-play:hover, .film-play:focus-visible { background: var(--neon-green); color: var(--paper); }
+.film-play span {
+  display: block;
+  width: 0;
+  margin-inline: auto;
+  transform: translateX(10%);
+  border-block: .7rem solid transparent;
+  border-left: 1.1rem solid currentColor;
 }

@@ -176,8 +176,8 @@ header { border-bottom: 0; }
 
 .film-play {
   position: absolute;
-  inset: 0;
-  margin: auto;
+  inset: auto 3% 5% auto;
+  margin: 0;
   width: clamp(3.25rem, 8vw, 5rem);
   aspect-ratio: 1;
   padding: 0;

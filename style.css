@@ -222,8 +222,30 @@ body { background: var(--paper); }
   border-radius: 0;
   box-shadow: none;
 }
-.bar strong { font-weight: 700; letter-spacing: -.045em; }
-.bar a { color: var(--ink); text-decoration-thickness: 1px; }
+.bar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+.studio-logo {
+  grid-column: 2;
+  display: block;
+  width: 4.25rem;
+  height: 2.75rem;
+  object-fit: cover;
+}
+.bar nav, .bar > a { justify-self: end; }
+.bar nav { justify-content: flex-end; gap: .25rem .85rem; }
+.bar a {
+  color: var(--ink);
+  text-decoration: none;
+  font: 700 1rem/1.2 "Barlow Condensed", "Arial Narrow", sans-serif;
+  padding-block: .3rem;
+}
+.bar a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 48rem) {
+  .bar nav, .bar > a { grid-column: 1 / -1; }
+}
 .bar a:hover, .bar a:focus-visible { color: var(--yellow); }
 .label, figcaption {
   font-family: "Courier New", monospace;

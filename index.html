@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Artificial Motion | Andy’s stop-motion research</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&amp;family=Geist:wght@400;500;600;700&amp;display=swap">
-  <link rel="stylesheet" href="style.css?v=sticky-header">
+  <link rel="stylesheet" href="style.css?v=mobile-menu">
   <script defer src="film-player.js"></script>
   <script type="importmap">
     {
@@ -19,10 +19,11 @@
     }
   </script>
   <script type="module" src="cover-gradient.js?v=graphite"></script>
+  <script defer src="header-menu.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to film</a>
-<header><div class="bar"><a class="home-link" href="index.html" aria-label="Andy Cozub, home"><img width="80" height="80" class="studio-logo" src="images/ac-logo.webp" alt="Andy Cozub"></a><nav aria-label="Sections"><a href="#film">Film</a><a href="#log">Findings</a><a href="#sources">Sources</a><a href="#gallery">Visual notes</a><a href="#workspace">Workspace</a></nav></div></header>
+<header><div class="bar"><a class="home-link" href="index.html" aria-label="Andy Cozub, home"><img width="80" height="80" class="studio-logo" src="images/ac-logo.webp" alt="Andy Cozub"></a><button class="menu-toggle" type="button" aria-label="Navigation menu" aria-controls="header-navigation" aria-expanded="false" hidden><span aria-hidden="true"></span></button><nav id="header-navigation" aria-label="Sections"><a href="#film">Film</a><a href="#log">Findings</a><a href="#sources">Sources</a><a href="#gallery">Visual notes</a><a href="#workspace">Workspace</a></nav></div></header>
 <main id="main" class="film-page">
   <section id="film" class="cover" aria-labelledby="title">
     <div class="cover-gradient" aria-hidden="true" inert></div>

@@ -145,7 +145,6 @@ header { border-bottom: 0; }
   z-index: 0;
   inset: 0;
   overflow: hidden;
-  border-radius: 1.5rem;
   pointer-events: none;
   background: radial-gradient(ellipse at 88% 15%, #bfbfbf66, transparent 47%),
               linear-gradient(125deg, var(--paper), var(--graphite) 55%, #626262 85%, var(--silver));
@@ -218,7 +217,6 @@ body { background: var(--paper); }
   margin-block: 0 1rem;
   padding: 1rem 0;
   border: 0;
-  border-bottom: 1px solid var(--rule);
   border-radius: 0;
   box-shadow: none;
 }
@@ -252,7 +250,13 @@ body { background: var(--paper); }
   font-size: .78rem;
 }
 .label { font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
-.cover { padding: clamp(1.1rem, 4vw, 3.5rem); }
+.film-page { width: 100%; --content-width: min(88rem, 92%); }
+.film-page > section:not(.cover) { width: var(--content-width); margin-inline: auto; }
+.cover {
+  --cover-padding: clamp(1.1rem, 4vw, 3.5rem);
+  padding-block: var(--cover-padding);
+  padding-inline: calc((100% - var(--content-width)) / 2 + var(--cover-padding));
+}
 .film-content {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

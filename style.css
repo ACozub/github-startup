@@ -174,12 +174,6 @@ body { background: var(--paper); }
   gap: 1rem clamp(1rem, 3vw, 3rem);
 }
 .film-content > :not(.film-credit) { grid-column: 1 / -1; }
-.film-content > .label {
-  margin: 0;
-  padding-top: 1rem;
-  border-top: 1px solid var(--yellow);
-  color: var(--yellow);
-}
 .film-content h1, main > section > h2, .reader h1 {
   font-family: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
   text-transform: uppercase;
@@ -188,7 +182,7 @@ body { background: var(--paper); }
   letter-spacing: -.025em;
 }
 .film-content h1 { font-size: clamp(3.25rem, 9.5vw, 9.25rem); }
-.film-content > p:not(.label) { margin: 0; max-width: 64ch; }
+.film-content > p { margin: 0; max-width: 64ch; }
 .film-player { position: relative; margin-top: .4rem; }
 .film-player video {
   display: block;

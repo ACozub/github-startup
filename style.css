@@ -20,23 +20,22 @@ main, .bar, footer { width: min(88rem, 92%); margin-inline: auto; }
 footer, nav { display: flex; flex-wrap: wrap; gap: .65rem 1.5rem; align-items: center; }
 footer { justify-content: space-between; padding-block: 1rem; }
 footer { font-family: "Geist", "Segoe UI", sans-serif; }
+header { position: sticky; top: 0; z-index: 2; background: var(--paper); }
+html { scroll-padding-top: 4.5rem; }
 .bar {
-  margin-block: 0 1rem;
-  padding: 1rem 0;
-  gap: .65rem 1.5rem;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  display: flex;
+  justify-content: center;
   align-items: center;
+  gap: clamp(.75rem, 2vw, 2rem);
+  padding-block: .35rem;
 }
 .studio-logo {
-  grid-column: 2;
   display: block;
   width: 80px;
-  height: auto;
-  max-width: 100%;
+  height: 48px;
+  object-fit: cover;
 }
-.bar nav, .bar > a { justify-self: end; }
-.bar nav { justify-content: flex-end; gap: .25rem .85rem; }
+.bar nav { justify-content: center; gap: .15rem .85rem; }
 .bar a {
   color: var(--ink);
   text-decoration: none;
@@ -44,15 +43,16 @@ footer { font-family: "Geist", "Segoe UI", sans-serif; }
   padding-block: .3rem;
 }
 .bar a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-@media (max-width: 48rem) {
-  .bar nav, .bar > a { grid-column: 1 / -1; }
+.bar .home-link { padding: 0; }
+@media (max-width: 30rem) {
+  html { scroll-padding-top: 6rem; }
 }
 .bar a:hover, .bar a:focus-visible { color: var(--yellow); }
 
 a, summary { color: var(--accent); text-underline-offset: .2em; }
 a:hover, summary:hover { color: white; }
 :focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
-.skip { position: absolute; top: .5rem; left: .5rem; padding: .6rem; background: #202020; transform: translateY(-160%); z-index: 2; }
+.skip { position: absolute; top: .5rem; left: .5rem; padding: .6rem; background: #202020; transform: translateY(-160%); z-index: 3; }
 .skip:focus { transform: none; }
 section { padding-block: clamp(2rem, 5vw, 4rem); border-bottom: 1px solid var(--rule); }
 .pairs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 3rem; }
@@ -251,7 +251,6 @@ main > section > h2 { max-width: 23ch; font-size: clamp(2.5rem, 5.5vw, 5.25rem);
 }
 @media (max-width: 45rem) {
   .film-content { grid-template-columns: minmax(0, 1fr); }
-  .bar { gap: .6rem; }
 }
 @media (prefers-reduced-transparency: reduce), (forced-colors: active) {
   .film-credit { background: Canvas; backdrop-filter: none; }
